@@ -12,6 +12,8 @@
 
 [![English](./assets/language-english.svg)](./README.en.md) [![Русский](./assets/language-russian.svg)](./README.md)
 
+[📓 Журнал действий](JOURNAL.md)
+
 > Англоязычная документация: [Culture Overview (EN)](./docs/CULTURE_OVERVIEW.en.md).
 
 ## 📜 Как читать этот свод
