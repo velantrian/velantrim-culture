@@ -4,6 +4,8 @@
 
 [![English](./assets/language-english.svg)](./README.en.md) [![Русский](./assets/language-russian.svg)](./README.md)
 
+[📓 Activity journal](JOURNAL.md)
+
 > English culture documentation: [Culture Overview](./docs/CULTURE_OVERVIEW.en.md).
 
 > [!NOTE]
